@@ -1,17 +1,27 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>YouCan privacy policy</title><link rel="stylesheet" href="style.css"></head><body><main><header><a href="index.html">YouCan</a></header><nav><a href="index.html">Support</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a></nav>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>YouCan privacy policy</title><link rel="stylesheet" href="style.css"></head><body><main><header><a href="index.html">YouCan</a></header><nav><a href="index.html">Support</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="child-safety.html">Child safety</a></nav>
 <h1>Privacy policy</h1>
-<p class="meta">Last updated 18 December 2026</p>
+<p class="meta">Last updated 24 December 2026</p>
 <p>This policy explains what the YouCan app collects, why, and the choices you have. YouCan is operated by Jehanzeb Sikandar ("we", "us"). Contact: <a href="mailto:sikandar.jehanzeb@gmail.com">sikandar.jehanzeb@gmail.com</a>.</p>
 <h2>What we collect</h2>
 <ul>
-<li><b>Account details:</b> your email address, used to sign you in with a one-time code.</li>
-<li><b>Profile:</b> first name, age, gender, photos, short bio, your activities and skill levels, and when you are usually free.</li>
-<li><b>Verification selfie:</b> a photo you take in the app so we can check that you match your profile photos. It is never shown to other users.</li>
-<li><b>Location:</b> your precise location while you use the app, to find buddies and venues near you. Other users only see an approximate distance, never your location.</li>
+<li><b>Account details:</b> your email address, and a password, used to sign you in. The password is stored scrambled, so we cannot read it.</li>
+<li><b>Profile:</b> first name, birth year, gender, who you want to meet, photo, short bio, neighborhood name, your activities and skill levels, and when you are usually free.</li>
+<li><b>Verification selfie:</b> a photo you take in the app so we can check that you match your profile photo. It is never shown to other users. See "The face check" below.</li>
+<li><b>Location:</b> your ZIP code, and the point on the map it stands for. If we cannot find your ZIP code, we ask for your phone's location once instead. We round the point to about 1 km (0.6 miles) before we store it, and use it to find buddies and venues near you. Other users see your neighborhood name and an approximate distance, never your ZIP code or the point.</li>
 <li><b>Messages and meetups:</b> chats with your matches, meetups you propose or accept, and check-ins.</li>
 <li><b>Safety records:</b> reports and blocks you make or receive.</li>
-<li><b>Usage data:</b> basic records of how the app is used, such as which sponsored items were shown or tapped, so we can improve the app and count ad views.</li>
+<li><b>Notification address:</b> if you allow notifications, a code from Apple that lets us alert your iPhone. It is removed when you sign out or delete your account.</li>
+<li><b>Usage data:</b> basic records of how the app is used, such as who you connected with or passed on, news and events you hid, and which sponsored items were shown or tapped, so we can improve what you see and count ad views.</li>
+</ul>
+<h2 id="face-check">The face check</h2>
+<p>Before other people can see you, and when you change your photo later, our software compares your selfie with your profile photo. To do that it measures the shape of the faces in both pictures (some laws call this biometric data or face geometry). From version 1.0.2, the app asks for your agreement first.</p>
+<ul>
+<li>The only purpose is to check that both pictures show the same person. We never use it for ads, never sell it, and never use it to look for you anywhere else.</li>
+<li>The measurements exist only while the check runs, normally less than a minute, and are deleted when it ends. We keep the result and a score that says how alike the pictures were.</li>
+<li>If the result is unclear several times, a person on our team compares the pictures.</li>
+<li>The selfie is deleted as soon as the check has decided. If a person on our team has to decide, we keep it until they have.</li>
+<li>When you change your photo, we compare a new selfie with your new photo and your current one.</li>
 </ul>
 <h2>How we use it</h2>
 <ul>
@@ -22,16 +32,16 @@
 <p>We do not sell your personal data, and we do not track you across other companies' apps or websites.</p>
 <h2>Who can see your data</h2>
 <ul>
-<li><b>Other users:</b> people in your area who share an activity can see your first name, age, photos, bio, activities and approximate distance. Only your matches can message you. Contact details you share in chat stay hidden until you have met and both agreed to meet again.</li>
-<li><b>Service providers:</b> we store data with Supabase (database, sign-in and file storage) and send notifications through Apple. They process data only to provide those services.</li>
+<li><b>Other users:</b> people in your area who share an activity can see your first name, age, photo, bio, neighborhood name, activities, usual free times and approximate distance. Someone you matched with can still open your profile, without your photo, for 7 days after the match ends, so that problems can be reported. Only your matches can message you. Contact details you share in chat stay hidden until you have met and both agreed to meet again.</li>
+<li><b>Service providers:</b> we store data with Supabase (database, sign-in and file storage), run the face check on GitHub's servers, which open your photo and selfie for the check and do not keep them, and send notifications through Apple. Your phone's maker (Apple or Google) turns your ZIP code into a point on the map. An alert contains your buddy's first name, never the text of a message. They process data only to provide those services.</li>
 <li><b>The law:</b> we may share data when the law requires it, or to protect someone's safety.</li>
 </ul>
 <h2>How long we keep it</h2>
-<p>We keep your data while your account is open. When you delete your account (Me &gt; Delete account), your profile, photos, selfie, matches and messages are deleted. We may keep a record of serious safety reports about an account for up to two years so that banned people cannot simply return.</p>
+<p>We keep your data while your account is open. When you delete your account (Me &gt; Delete account), your profile, photos, selfie, location, matches and messages are deleted. If there were serious safety reports about an account, we keep those reports for up to two years with a scrambled form of its email address, so that banned people cannot simply return. Reports you made about other people stay too, without your name on them. Backup copies of our database can still contain deleted data for up to 7 days. We use them only to repair the service after a failure.</p>
 <h2>Your choices and rights</h2>
 <ul>
 <li>Edit your profile or activities at any time in the app.</li>
-<li>Turn off location or notifications in your iPhone settings. Matching needs location to work.</li>
+<li>Turn off location or notifications in your phone settings. Matching works with your ZIP code alone.</li>
 <li>Ask us for a copy of your data, a correction, or deletion by emailing us. Depending on where you live (for example California or the EU), you may have further rights under local law, and we will honour them.</li>
 </ul>
 <h2>Age limit</h2>
