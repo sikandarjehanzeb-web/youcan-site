@@ -1,0 +1,13 @@
+/* The Field Guide card pages (cards/N.html) and get.html */
+[hidden]{display:none!important}
+.human{max-width:460px;margin:22px 0 0;background:var(--card);border-radius:30px;padding:12px}
+.human>div{background:#fff1dc;color:#22242b;border-radius:22px;padding:14px 14px 18px}
+.human .top{display:flex;justify-content:space-between;align-items:center;margin:0 4px 10px;font:400 17px/1.2 "Bagel Fat One",Inter,sans-serif}
+.human .top b{font-weight:400;background:var(--card);color:var(--on-card);border-radius:99px;padding:5px 13px 6px}
+.human img{display:block;width:100%;height:auto;border-radius:16px}
+.human h1{font-size:34px;text-align:center;margin:16px 0 12px}
+.human dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:0 6px;font-size:16px;line-height:1.4;font-weight:600}
+.human dt{font:400 16px/1.4 "Bagel Fat One",Inter,sans-serif}
+.human dd{margin:0}
+.stores{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:8px}
+.soon{color:var(--muted);font-size:15px;margin-top:0}
