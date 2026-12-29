@@ -10,4 +10,8 @@
 .human dt{font:400 16px/1.4 "Bagel Fat One",Inter,sans-serif}
 .human dd{margin:0}
 .stores{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:8px}
+.gift{border:2px solid var(--orange);border-radius:22px;padding:4px 20px 8px;margin:26px 0 0;max-width:460px}
+.gift h2{margin-top:16px}
+.gift .meta{margin-bottom:8px}
+.gift .code{font-size:20px;letter-spacing:2px}
 .soon{color:var(--muted);font-size:15px;margin-top:0}
