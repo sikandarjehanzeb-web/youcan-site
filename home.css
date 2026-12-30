@@ -1,0 +1,101 @@
+/* Front page only. Colors and fonts come from style.css. Each panel sets its own colors, so it looks the same in dark mode. */
+.home{max-width:none;padding:0;--y:#ffb91f;--g:#14915f;--b:#2f63d6;--p:#f284a8;--l:#a78bf0;--c:#fff8ec;--d:#22242b}
+.home h1,.home h2,.home h3{text-wrap:balance}
+.home video{height:auto}
+.home [hidden]{display:none!important}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.get{white-space:nowrap}
+.dl{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.dl img{width:92px;height:92px;border-radius:14px;display:none}
+.dl span{display:none;font-size:15px;font-weight:600;line-height:1.35}
+
+/* top */
+.top{background:linear-gradient(#f4582f,#ff5e3a 70%);color:var(--c);overflow:hidden}
+.top header{display:flex;justify-content:space-between;align-items:center;padding-top:22px}
+.top header a:first-child{color:var(--c);font-size:36px}
+.top header a+a{font:600 16px Inter,sans-serif;color:var(--c);text-decoration:underline;text-underline-offset:4px;padding:10px 0}
+.top .get,.panel .get,.bye .get{background:var(--d);color:var(--c)}
+.top .get small,.panel .get small,.bye .get small{color:#ffcb52}
+.home .top h1{font-size:clamp(58px,8.6vw,122px);line-height:.92;margin:34px 0 20px}
+.home .top .lead{font-size:clamp(25px,2.7vw,36px);margin:0 0 26px}
+.crowd{display:block;width:100%;aspect-ratio:2;object-fit:cover;mask-image:linear-gradient(transparent,#000 22%),linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-composite:intersect}
+
+/* phones */
+.phone{position:relative;width:min(300px,76vw);flex:none;margin:0 auto}
+.phone video{display:block;width:100%;aspect-ratio:390/844;border:9px solid var(--d);border-radius:50px;background:var(--c);box-shadow:0 24px 50px rgba(0,0,0,.25)}
+.stop{position:absolute;right:-8px;bottom:26px;width:48px;height:48px;border-radius:50%;border:3px solid var(--c);background:var(--d);color:var(--c);cursor:pointer;padding:0;display:grid;place-items:center}
+.stop svg{width:18px;height:18px;fill:currentColor}
+.stop .go,.stop[aria-pressed=true] .no{display:none}.stop[aria-pressed=true] .go{display:block}
+:is(a,button,video,summary):focus-visible{outline:3px solid var(--b);outline-offset:4px}
+.top :focus-visible,.panel :focus-visible{outline-color:var(--c)}
+
+/* sections */
+.home section{padding:84px 0 0}
+.home section>.wrap>h2,.big{font-size:clamp(36px,5vw,62px);line-height:1.04;margin:0 0 14px}
+.home section>.wrap>h2:has(+.hob){margin-bottom:30px}
+.sub{font-size:19px;max-width:34em;margin:0 0 34px}
+.panels{display:grid;gap:22px}
+.panel{border-radius:36px;padding:40px 26px 0;overflow:hidden;display:flex;flex-direction:column;gap:32px;color:var(--c)}
+.panel .phone{margin-bottom:-56px}
+.panel .stop{bottom:84px}
+.panel h3{font:400 clamp(32px,3.6vw,46px)/1.06 "Bagel Fat One",Inter,sans-serif;margin:0 0 12px}
+.panel p{font-size:18px;margin:0;max-width:26em}
+.blue{background:var(--b)}.green{background:#107a50}.yellow{background:var(--y);color:var(--d)}.lilac{background:var(--l);color:var(--d)}.pink{background:var(--p);color:var(--d)}
+.note{color:var(--muted);font-size:15px;margin:18px 0 0}
+
+/* hobbies */
+.hob{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:0;padding:0;list-style:none}
+.hob li{margin:0;position:relative;border-radius:28px;overflow:hidden}
+.hob video{display:block;width:100%;height:100%;aspect-ratio:1;object-fit:cover}
+.hob b{position:absolute;left:18px;bottom:14px;font:400 clamp(18px,2.3vw,28px)/1.1 "Bagel Fat One",Inter,sans-serif;color:var(--c)}
+.hob .dk b{color:var(--d)}
+.hob .up b{bottom:auto;top:14px}
+.hob .more{background:var(--p);color:var(--d);display:flex;flex-direction:column;justify-content:space-between;gap:10px;padding:18px;font-weight:600;font-size:clamp(13px,1.5vw,17px);line-height:1.4}
+.hob .more b{position:static;order:-1;color:inherit}
+.row{display:flex;justify-content:flex-end;margin:14px 0 0}
+.quiet{border:2px solid currentColor;background:none;color:inherit;border-radius:99px;font:600 15px Inter,sans-serif;padding:10px 20px;cursor:pointer}
+
+/* campaign videos */
+.duo{display:grid;gap:30px;align-items:center}
+.reel{position:relative;width:min(340px,100%);margin:0 auto;border-radius:32px;overflow:hidden;background:var(--d)}
+.reel video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover}
+.play{position:absolute;inset:0;width:100%;border:0;background:none;cursor:pointer;display:flex;align-items:flex-end;justify-content:center;padding-bottom:28px}
+.play span{background:var(--d);color:var(--c);border-radius:99px;font:400 21px/1 "Bagel Fat One",Inter,sans-serif;padding:16px 26px;display:flex;gap:10px;align-items:center}
+.play svg{width:16px;height:16px;fill:#ffcb52}
+.reel.on .play{display:none}
+.care{margin:22px 0 0;padding:0;list-style:none}
+.care li{margin:0;padding:15px 0;border-top:2px solid color-mix(in srgb,var(--ink) 14%,transparent);font-size:17px}
+.care b{display:block;font:400 22px/1.25 "Bagel Fat One",Inter,sans-serif}
+
+/* first 100 */
+.gift{border-radius:36px;background:var(--y);color:var(--d);overflow:hidden;display:grid}
+.gift>div{padding:36px 28px}
+.gift img{display:block;width:100%;height:100%;object-fit:cover;min-height:240px}
+.gift p{margin:0 0 14px}
+.gift .small{font-size:15px;line-height:1.55;margin:0}
+
+/* end */
+.help{display:grid;gap:10px 56px;padding-bottom:70px}
+.help h2{font-size:34px;margin:0 0 6px}
+.love{font:400 24px/1.25 "Bagel Fat One",Inter,sans-serif;margin:28px 0}
+@media (prefers-color-scheme:dark){.bye .get{background:#fff8ec;color:#22242b}.bye .get small{color:#c73e17}}
+
+@media (min-width:860px){
+.dl img,.dl span{display:block}
+.top .wrap{display:grid;grid-template-columns:1fr 320px;column-gap:56px}
+.top header{grid-column:1/-1}
+.top .say{display:flex;flex-direction:column}
+.crowd{margin-top:auto;width:calc(100% + 40px);margin-left:-40px}
+.top .phone{margin:26px 0 56px;width:320px;align-self:start}
+.panel{flex-direction:row;padding:0 8%;align-items:center;justify-content:space-between;min-height:600px}
+.panel:nth-child(even){flex-direction:row-reverse}
+.panel .phone{margin:56px 0 -90px;width:310px;align-self:flex-start}
+.panel>div:first-child{max-width:440px}
+.panel .stop{bottom:118px}
+.hob{grid-template-columns:repeat(3,1fr);gap:22px}
+.hob b{left:24px;bottom:18px}.hob .more{padding:26px}
+.duo{grid-template-columns:1fr 340px;gap:80px}.duo.flip{grid-template-columns:340px 1fr}.duo.flip .reel{order:-1}
+.gift{grid-template-columns:1.1fr 1fr}.gift>div{padding:52px 48px}
+.help{grid-template-columns:1fr 1fr}.help>.all{grid-column:1/-1}
+.home section{padding-top:120px}
+}
